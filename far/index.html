@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAR Training · scarica l'app</title>
+<meta name="description" content="FAR Training, l'app di ginnastica di Filipe Ramos. Gratis su App Store e Google Play.">
+<meta name="theme-color" content="#1F1F1F">
+<link rel="canonical" href="https://filiperamos.it/far/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Filipe Ramos">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://filiperamos.it/far/">
+<meta property="og:title" content="FAR Training · scarica l'app">
+<meta property="og:description" content="Scegli un movimento, fai il test e allenati con una missione breve al giorno. Gratis su iPhone e Android.">
+<meta property="og:image" content="https://filiperamos.it/img/condividi.jpg">
+<link rel="icon" href="../marchio/testa.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,800;1,900&family=Figtree:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../stile.css">
+<script>
+// Dal telefono si va dritti allo store giusto; dal computer restano i due bottoni.
+(function () {
+  var ua = navigator.userAgent || '';
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var android = /Android/.test(ua);
+  var resta = new URLSearchParams(location.search).has('resta');
+  if (resta) return;
+  if (ios) location.replace('https://apps.apple.com/it/app/far-training/id6798049532');
+  else if (android) location.replace('https://play.google.com/store/apps/details?id=com.fartraining.app&referrer=utm_source%3Dfiliperamos.it');
+})();
+</script>
+<style>
+.app { background: var(--nero); color: #E4E1DC; min-height: calc(100svh - 68px); padding: clamp(40px, 8vw, 96px) var(--margine); }
+.app .dentro { max-width: 640px; }
+.app .stato { display: block; font: italic 800 13px/1 var(--display); text-transform: uppercase; letter-spacing: .06em; color: var(--arancio); margin-bottom: 14px; }
+.app h1 { margin: 0 0 18px; font: italic 900 clamp(40px, 9vw, 76px)/.95 var(--display); text-transform: uppercase; color: #fff; letter-spacing: -.01em; }
+.app p { margin: 0 0 14px; font-size: 18px; }
+.app .motto { display: block; margin: 22px 0 30px; font: italic 800 15px/1.3 var(--display); text-transform: uppercase; color: #fff; }
+.negozi { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 22px; }
+.negozi a {
+  display: inline-flex; align-items: center; min-height: 54px; padding: 0 26px;
+  background: var(--arancio); color: var(--nero); text-decoration: none;
+  font: italic 900 16px/1 var(--display); text-transform: uppercase; letter-spacing: .03em;
+  transition: background .2s var(--esci), transform .12s var(--esci);
+}
+.negozi a:hover { background: #fff; }
+.negozi a:active { transform: translateY(1px); }
+.app .piccolo { font-size: 15px; color: #B8B3AB; }
+.app .piccolo a { color: #fff; }
+</style>
+</head>
+<body>
+
+<header class="testata">
+  <a class="logo" href="../" aria-label="Filipe Ramos, home"><img src="../marchio/logo.svg" alt="Filipe Ramos" width="112" height="38"></a>
+  <nav><a href="https://www.instagram.com/fartraining/">@fartraining</a></nav>
+</header>
+
+<main class="app">
+  <div class="dentro">
+    <span class="stato">Gratis su iPhone e Android</span>
+    <h1>FAR Training</h1>
+    <p>La mia app di ginnastica. Scegli un movimento, dal primo strict pull up al ring muscle up, fai il test e parti dal tuo livello.</p>
+    <p>Ogni giorno una missione breve. Si sale quando passi il test di fase.</p>
+    <span class="motto">Train like a game. Progress like an athlete.</span>
+    <div class="negozi">
+      <a href="https://apps.apple.com/it/app/far-training/id6798049532">App Store</a>
+      <a href="https://play.google.com/store/apps/details?id=com.fartraining.app&amp;referrer=utm_source%3Dfiliperamos.it">Google Play</a>
+    </div>
+    <p class="piccolo">Tutti i programmi di skill sono nella versione gratuita. FAR Unlimited aggiunge i circuiti e toglie i limiti della versione gratuita, con 7 giorni di prova.</p>
+    <p class="piccolo">Prima di scaricarla, puoi provare la scala sulle <a href="https://guide.filiperamos.it/">guide gratuite</a>.</p>
+  </div>
+</main>
+
+</body>
+</html>
